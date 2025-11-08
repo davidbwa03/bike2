@@ -1,0 +1,42 @@
+/* ===== BikeBuddy Custom Styles ===== */
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f8f9fa;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar {
+  background-color: #007bff !important;
+}
+
+.navbar-brand, .nav-link, .navbar-text {
+  color: white !important;
+}
+
+.navbar-brand:hover, .nav-link:hover {
+  color: #ffe600 !important;
+}
+
+.card {
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.btn-primary:hover {
+  background-color: #0056b3;
+  border-color: #004999;
+}
+
+footer {
+  text-align: center;
+  padding: 15px;
+  background-color: #007bff;
+  color: white;
+  margin-top: 50px;
+}
